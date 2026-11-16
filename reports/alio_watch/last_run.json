@@ -1,5 +1,9 @@
 {
- "today": "2026-11-09",
- "ok": false,
- "error": "ALIO 접속 실패(/item/itemReportListSusi.json): <urlopen error timed out>"
+ "today": "2026-11-16",
+ "ok": true,
+ "counts": {
+  "변동 없음": 70,
+  "개정 의심": 1
+ },
+ "total": 71
 }
